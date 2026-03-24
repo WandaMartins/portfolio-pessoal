@@ -13,6 +13,7 @@
 
 <body>
     <header class="cabecalho">
+
         <nav class="menu">
             <ul>
                 <li><a href="#sobre">Sobre</a></li>
@@ -22,70 +23,78 @@
             </ul>
         </nav>
 
-        <div class="conteudo">
-            <div class="texto">
-                <h1>Olá, meu nome é <br><span class="texto-span">Wanda Martins</span></h1>
-                <p>Estudante de Análise e Desenvolvimento de Sistemas</p>
-            </div>
-            
-            <img class="img-perfil" src="imagens/WM.jpg" alt="Foto de perfil de Wanda Martins">
-        </div>
-    </header>
+        <div class="conteudo-card">
+            <div class="conteudo">
 
+                <div class="texto">
+                    <h1>Wanda Martins</h1>
+                    <p>Estudante de Análise e Desenvolvimento de Sistemas</p>
+                    <span class="texto-span">Em constante evolução na tecnologia 🚀</span>
+                </div>
+
+                <img src="./imagens/WM.jpg" alt="Foto de perfil da aluna Wanda Martins" class="img-perfil">
+
+            </div>
+        </div>
+
+    </header>
+    
     <main>
         <section id="sobre">
-            <h2>Sobre Mim</h2>
-            <p>
-                Me chamo Wanda Martins, tenho 27 anos e sou de São Paulo. Atualmente sou estudante de Análise e
-                Desenvolvimento de Sistemas, área pela qual venho desenvolvendo grande interesse, principalmente pela
-                possibilidade de criar soluções e aprender constantemente novas tecnologias.
+            <h2 class="titulo">Sobre Mim</h2>
 
-                Sempre fui uma pessoa curiosa e apaixonada por conhecimento. Antes de ingressar na área de tecnologia,
-                cursei sete semestres de Psicologia, experiência que contribuiu muito para o desenvolvimento do meu
-                olhar analítico, empatia e compreensão sobre comportamento humano — habilidades que também considero
-                valiosas no desenvolvimento de software.
+            <div class="sobre-card">
+                <p class="paragrafo-desc">
+                    Me chamo Wanda Martins, tenho 27 anos e sou de São Paulo. Atualmente sou estudante de Análise e
+                    Desenvolvimento de Sistemas, área pela qual venho desenvolvendo grande interesse, principalmente
+                    pela
+                    possibilidade de criar soluções e aprender constantemente novas tecnologias.
 
-                Além da tecnologia, tenho grande interesse por arte e cultura. Gosto de poesia, batalhas de rima,
-                leitura e teatro musical. Também tenho como hobby desenhar e pintar, atividades que estimulam minha
-                criatividade e atenção aos detalhes. Sou fã do universo de Harry Potter e acredito que histórias e
-                imaginação têm um papel importante na forma como enxergamos e criamos o mundo ao nosso redor.
+                    Sempre fui uma pessoa curiosa e apaixonada por conhecimento. Antes de ingressar na área de
+                    tecnologia,
+                    cursei sete semestres de Psicologia, experiência que contribuiu muito para o desenvolvimento do meu
+                    olhar analítico, empatia e compreensão sobre comportamento humano — habilidades que também considero
+                    valiosas no desenvolvimento de software.
 
-                Estou sempre em busca de aprender coisas novas e de me desenvolver tanto pessoal quanto
-                profissionalmente.
-            </p>
+                    Além da tecnologia, tenho grande interesse por arte e cultura. Gosto de poesia, batalhas de rima,
+                    leitura e teatro musical. Também tenho como hobby desenhar e pintar, atividades que estimulam minha
+                    criatividade e atenção aos detalhes. Sou fã do universo de Harry Potter e acredito que histórias e
+                    imaginação têm um papel importante na forma como enxergamos e criamos o mundo ao nosso redor.
+
+                    Estou sempre em busca de aprender coisas novas e de me desenvolver tanto pessoal quanto
+                    profissionalmente.
+                </p>
+            </div>
         </section>
 
         <section id="formacao">
             <h2>Formação</h2>
-            <div>
-                <h3>Formação Acadêmica</h3>
-                <ul>
-                    <li>Análise e Desenvolvimento de Sistemas — UNINTER (em andamento)</li>
-                    <li>Psicologia — UNIP (7 semestres cursados)</li>
-                </ul>
-            </div>
 
-            <div>
-                <h3>Cursos de Tecnologia</h3>
-                <ul>
-                    <li>HTML e CSS — Alura (4 cursos)</li>
-                    <li>Lógica de Programação com JavaScript — Alura (2 cursos)</li>
-                    <li>Arquitetura de Computadores — Alura</li>
-                </ul>
-            </div>
+            <div class="formacao-box">
 
-            <div>
-                <h3>Idiomas</h3>
-                <ul>
-                    <li>Inglês Básico</li>
-                </ul>
-            </div>
+                <div class="formacao-item">
+                    <h3>Formação Acadêmica</h3>
+                    <p>Análise e Desenvolvimento de Sistemas — UNINTER (em andamento)</p>
+                    <p>Psicologia — UNIP (7 semestres cursados)</p>
+                </div>
 
-            <div>
-                <h3>Cursos Complementares</h3>
-                <ul>
-                    <li>Informática</li>
-                </ul>
+                <div class="formacao-item">
+                    <h3>Cursos de Tecnologia</h3>
+                    <p>HTML e CSS — Alura</p>
+                    <p>Lógica de Programação com JavaScript — Alura</p>
+                    <p>Arquitetura de Computadores — Alura</p>
+                </div>
+
+                <div class="formacao-item">
+                    <h3>Idiomas</h3>
+                    <p>Inglês Básico</p>
+                </div>
+
+                <div class="formacao-item">
+                    <h3>Cursos Complementares</h3>
+                    <p>Informática</p>
+                </div>
+
             </div>
         </section>
 
@@ -97,13 +106,15 @@
                         <img src="imagens/projeto-one-piece.png" alt="Projeto interativo inspirado em One Piece">
                     </figure>
                     <h3>Projeto One Piece</h3>
-                    <p>Página interativa inspirada em One Piece com seleção de personagens que exibem imagem e descrição.</p>
+                    <p>Página interativa inspirada em One Piece com seleção de personagens que exibem imagem e
+                        descrição.</p>
                     <a href="https://wandamartins.github.io/projeto-one-piece-final/" target="_blank">Ver Projeto</a>
                 </article>
 
                 <article class="card">
                     <figure>
-                        <img src="imagens/projeto-carrossel.png" alt="Carrossel interativo de linguagens de programação">
+                        <img src="imagens/projeto-carrossel.png"
+                            alt="Carrossel interativo de linguagens de programação">
                     </figure>
                     <h3>Projeto Carrossel de Linguagens</h3>
                     <p>Carrossel interativo de linguagens de programação com destaque visual ao passar o mouse.</p>
@@ -115,7 +126,8 @@
                         <img src="imagens/projeto-portfólio-hobbie.png" alt="Projeto de portfólio pessoal">
                     </figure>
                     <h3>Projeto Portfólio</h3>
-                    <p>Site de portfólio com apresentação pessoal, links externos e elementos interativos em HTML, CSS e JavaScript.</p>
+                    <p>Site de portfólio com apresentação pessoal, links externos e elementos interativos em HTML, CSS e
+                        JavaScript.</p>
                     <a href="https://wandamartins.github.io/trabalho-fds/" target="_blank">Ver Projeto</a>
                 </article>
             </div>
@@ -136,7 +148,8 @@
 
                 <div>
                     <label for="mensagem">Mensagem</label>
-                    <textarea name="mensagem" id="mensagem" placeholder="Me conta o motivo do seu contato!!" rows="5"></textarea>
+                    <textarea name="mensagem" id="mensagem" placeholder="Me conta o motivo do seu contato!!"
+                        rows="5"></textarea>
                 </div>
                 <div>
                     <input type="submit" value="Enviar">
@@ -148,6 +161,8 @@
     <footer>
         <p>© 2026 Wanda Martins</p>
     </footer>
+
+    <script src="script.js"></script>
 </body>
 
 </html>
