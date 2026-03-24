@@ -1,0 +1,200 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* VARIÁVEIS (ajustadas pra contraste melhor) */
+:root {
+    --roxo-escuro: #3D1950;
+    --roxo-medio: #643B7A;
+    --roxo-claro: #916BA5;
+    --lilas: #EACCFA;
+    --lilas-medio: #C2A9CF;
+    --footer: #240733;
+
+    --texto-claro: #ffffff;
+    --texto-escuro: #1a1a1a;
+
+    /* fundo com transparência pros cards */
+    --card-bg: rgba(255, 255, 255, 0.15);
+}
+
+/* DARK MODE (mantido) */
+.dark-mode {
+    --roxo-medio: #1e1e1e;
+    --roxo-claro: #2c2c2c;
+    --lilas: #3a3a3a;
+    --lilas-medio: #2a2a2a;
+    --card-bg: rgba(255, 255, 255, 0.05);
+    --texto-claro: #ffffff;
+}
+
+/* BODY */
+body {
+    font-family: "Noto Rashi Hebrew", serif;
+    background-color: var(--roxo-claro);
+    color: var(--texto-claro);
+}
+
+/* HEADER */
+.cabecalho {
+    background-color: var(--roxo-medio);
+    padding: 40px 20px; /* aumentei pra dar mais respiro */
+}
+
+/* MENU */
+.menu {
+    display: flex;
+    justify-content: flex-start;
+    background-color: var(--roxo-escuro);
+    padding: 10px;
+}
+
+/* HOVER */
+.menu a:hover {
+    color: var(--lilas);
+}
+
+/* CONTEÚDO HEADER */
+.conteudo {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 40px; /* mais espaço */
+    margin-top: 30px;
+    flex-wrap: wrap;
+}
+
+/* IMAGEM */
+.img-perfil {
+    width: 160px; /* levemente menor pra equilibrar */
+    border-radius: 50%;
+}
+
+/* SEÇÕES (PADRÃO MAIS EQUILIBRADO) */
+section {
+    padding: 60px 20px; /* mais espaçamento vertical */
+    max-width: 1100px; /* limita largura (fica mais bonito) */
+    margin: auto; /* centraliza */
+}
+
+/* SOBRE */
+#sobre {
+    background-color: var(--roxo-claro);
+}
+
+/* FORMAÇÃO (CORRIGI TEXTO) */
+#formacao {
+    background-color: var(--lilas);
+    color: var(--texto-escuro); /* evita texto branco no claro */
+}
+
+/* PORTFÓLIO */
+#portfolio {
+    background-color: var(--lilas-medio);
+}
+
+/* CARDS (AJUSTE PRINCIPAL) */
+.projetos {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+/* CARD */
+.card {
+    background: var(--card-bg); /* efeito transparente */
+    backdrop-filter: blur(10px); /* efeito vidro */
+    -webkit-backdrop-filter: blur(10px); /* suporte Safari */
+
+    padding: 20px;
+    border-radius: 16px;
+
+    width: 260px; /* menor = mais proporcional */
+    text-align: center;
+
+    border: 1px solid rgba(255, 255, 255, 0.2); /* borda suave */
+
+    transition: 0.3s;
+}
+
+/* HOVER MAIS SUAVE */
+.card:hover {
+    transform: translateY(-5px); /* sobe em vez de crescer */
+}
+
+/* TEXTO DO CARD */
+.card h3,
+.card p {
+    color: var(--texto-escuro); /* garante leitura */
+}
+
+/* IMAGEM */
+.card img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+/* LINK */
+.card a {
+    display: inline-block;
+    margin-top: 10px;
+    color: var(--roxo-medio);
+    font-weight: bold;
+}
+
+/* CONTATO */
+#contato {
+    background-color: var(--roxo-claro);
+}
+
+/* FORM */
+form {
+    max-width: 500px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+/* INPUTS */
+input, textarea {
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+}
+
+/* BOTÃO */
+input[type="submit"] {
+    background-color: var(--roxo-medio);
+    color: white;
+    cursor: pointer;
+}
+
+/* FOOTER */
+footer {
+    background-color: var(--footer);
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* RESPONSIVO */
+@media (max-width: 768px) {
+
+    .menu {
+        display: none;
+    }
+
+    .conteudo {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .card {
+        width: 90%; /* ocupa mais espaço no mobile */
+    }
+}
